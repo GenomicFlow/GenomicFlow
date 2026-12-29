@@ -1,10 +1,16 @@
 ![GenomicFlow — Microbial Genomics](./GenomicFlow-cover.jpg)
 
+### Featured project: CircleLedger Studio
+
+**Circular DNA sequence comparison and interactive GenBank visualization.** Explore supplied annotations, try the 30-second fictional challenge and export editable SVG/PNG figures.
+
+[Explore CircleLedger](https://github.com/GenomicFlow/circle-ledger) · [Quick tutorials](https://github.com/GenomicFlow/circle-ledger/blob/main/GUIDE.md) · [Give feedback](https://github.com/GenomicFlow/circle-ledger/discussions/1)
+
 ### How do bacterial genomes differ?
 
-I use **Python** and **Google Colab** to compare the order of genes, map the plasmids bacteria carry and visualize how isolates are related.
+I use **Python** and **Google Colab** to compare the order of genes, map circular sequence coordinates and visualize how isolates are related.
 
-![Three schematic views of bacterial genomes showing gene order, circular plasmid maps and a phylogenetic tree.](./genome-views.svg)
+![Three schematic views of bacterial genomes showing gene order, circular maps and a phylogenetic tree.](./genome-views.svg)
 
 ### Open a notebook
 
