@@ -1,5 +1,7 @@
 ![GenomicFlow — Microbial Genomics](./GenomicFlow-cover.jpg)
 
+
+**[Try the five tools and share technical feedback ↗](https://github.com/GenomicFlow/GenomicFlow/discussions/1)**
 ### Featured project: CircleLedger Studio
 
 **Circular DNA sequence comparison and interactive GenBank visualization.** Explore supplied annotations, try the 30-second fictional challenge and export editable SVG/PNG figures.
